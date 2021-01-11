@@ -1,1 +1,49 @@
 Welcome to the Master-project wiki!
+
+### RSA
+RSA - relative accessible surface area (relative solvent accessibility) of amino acid residue.\
+Measure of residue solvent exposure, in other words the extent of accessibility of acid to solvent (water)
+
+`RSA = ASA/MaxASA`
+
+ASA - solvent-accessible solvent area,\
+MaxASA - max solvent area for acid, taken from Rose (1985) _!maybe change to Tein (2013)_
+
+### Bfactor
+Bfactor - temp factor, reflects to atomic fluctuations
+
+### Salt Bridges
+_J. E. Donald, D. W. Kulp, W. F. DeGrado, Salt bridges: Geometrically specific, designable interactions._
+
+Anionic acids: ASP, GLU\
+Cationic acids: LYS, ARG, HIS (TYR, SER)
+
+1. Barlow and Thornton. **Distance cutoff of 4 Å between N-O atom pairs** as a definition of salt bridge formation. Greater than this distance apart do not qualify as forming a salt bridge\
+Kumar and Nussinov. Distance cutoff of 4 Å between functional group centroids
+
+### Hydrogen bonds
+https://sci-hub.se/https://doi.org/10.1002/prot.22248
+
+http://pubs.sciepub.com/ajme/3/2/3/index.html
+
+Donor and acceptor atoms of polar sidechains are defined from the article and released in functions `isDonor()` and `isAcceptor()`\
+Distance criterion: b/w donor and acceptor < 3.5 A\
+Angles criterion: DHA angle > 90 (donor-hydrogen-acceptor)\
+Hydrogen bonds between polar sidechains and mainchain/sidechain atom groups:\
+Hydrogen bonds between polar sidechains and water:\
+* HA distance < 2.52 for SC as a donor
+* 2.72 < DA distance <3.25 for SC as an acceptor
+
+### Pi-Pi interactions
+* https://pubs.rsc.org/en/content/articlelanding/2016/sc/c5sc01386k#!divAbstract
+* https://sci-hub.se/10.1016/0022-2836(91)90271-7#
+* https://www.jbc.org/content/273/25/15458.full.pdf
+
+Involved acids: HIS, TYR, TRP, PHE\
+Consider 2 cases of angle b/w normals to ring planes of acids (pipi_angle): 
+1. pipi_angle < 90 and
+2. pipi_angle < 90\
+Distance and angle criteria:\
+1. distance b/w centres of rings <= 4.4 A & pipi_angle < 30
+2. distance b/w centres of rings <= 5.5 A & 60 < pipi_angle < 120
+
