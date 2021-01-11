@@ -1,5 +1,7 @@
 Welcome to the Master-project wiki!
 
+https://science.sciencemag.org/content/sci/suppl/2019/05/01/364.6439.480.DC1/aav5095_Gaiha_SM.pdf
+
 ### RSA
 RSA - relative accessible surface area (relative solvent accessibility) of amino acid residue.\
 Measure of residue solvent exposure, in other words the extent of accessibility of acid to solvent (water)
@@ -27,8 +29,8 @@ https://sci-hub.se/https://doi.org/10.1002/prot.22248
 http://pubs.sciepub.com/ajme/3/2/3/index.html
 
 Donor and acceptor atoms of polar sidechains are defined from the article and released in functions `isDonor()` and `isAcceptor()`\
-Distance criterion: b/w donor and acceptor < 3.5 A\
-Angles criterion: DHA angle > 90 (donor-hydrogen-acceptor)\
+**Distance criterion: b/w donor and acceptor < 3.5 A**\
+**Angles criterion: DHA angle > 90 (donor-hydrogen-acceptor)**\
 Hydrogen bonds between polar sidechains and mainchain/sidechain atom groups:\
 Hydrogen bonds between polar sidechains and water:\
 * HA distance < 2.52 for SC as a donor
@@ -42,8 +44,31 @@ Hydrogen bonds between polar sidechains and water:\
 Involved acids: HIS, TYR, TRP, PHE\
 Consider 2 cases of angle b/w normals to ring planes of acids (pipi_angle): 
 1. pipi_angle < 90 and
-2. pipi_angle < 90\
-Distance and angle criteria:\
-1. distance b/w centres of rings <= 4.4 A & pipi_angle < 30
-2. distance b/w centres of rings <= 5.5 A & 60 < pipi_angle < 120
+2. pipi_angle < 90
+
+**Distance and angle criteria:**
+**1. distance b/w centres of rings <= 4.4 A & pipi_angle < 30**
+**2. distance b/w centres of rings <= 5.5 A & 60 < pipi_angle < 120**
+
+### Pi-Cation interactions
+* https://en.wikipedia.org/wiki/Cation%E2%80%93pi_interaction
+* https://www.pnas.org/content/96/17/9459
+
+We assume Lys and Arg are always protonated.\
+Cationic sidechain (Lys or Arg) and Aromatic sidechain (Phe, Tyr, or Trp)\
+**Distance cutoff - 6 A** and **angle < 30**
+
+### Disulfide 
+* https://academic.oup.com/peds/article/17/11/795/1632483
+
+CYS amino acids with S atoms, with distance cutoff < 3A. (in article 2.3 A is used)
+
+### Van der Waals interactions
+* https://sci-hub.se/https://doi.org/10.1021/j100785a001#
+* https://en.wikipedia.org/wiki/Lennard-Jones_potential
+
+Lenard-Jones potential 
+
+### Metal bonds
+* https://sci-hub.se/https://doi.org/10.1107/S0907444906014594#
 
