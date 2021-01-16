@@ -1,15 +1,17 @@
 # Centrality metrics
 
-**Betweenness centrality** measures how often a node occurs on all shortest paths between two nodes.\
-Nodes with a high betweenness centrality are interesting because they lie on communication paths and can control information flow.\
-It is basically defined as the number of shortest paths in the graph that pass through the node divided by the total number of shortest paths.\
-The vertex and edge betweenness are (roughly) defined by the number of geodesics (shortest paths) going through a vertex or an edge
+**Betweenness centrality** (vertex and edge)
 
-Community walktrap - 
+Measures how often a node occurs on all shortest paths between two nodes. Nodes with a high betweenness centrality are interesting because they lie on communication paths and can control information flow. It's defined as the number of shortest paths in the graph that passes through the node divided by the total number of shortest paths.
 
-Degree of vertex - number of its adjacent edges
+**Community Walktrap community finding algorithm**\
+https://arxiv.org/abs/physics/0512106 \
+The idea is that short random walks tend to stay in the same community. Larger weights correspond for stronger connections. Steps - the length of random walks to perform.
 
-Cloness centrality measures how many steps is required to access every other vertex from a given vertex.
+**Degree of vertex**\
+Number of its adjacent edges
 
-Neigbors - Returns adjacent vertices to a given vertex.
+**Closeness centrality**\
+Measures how many steps required to access every other vertex from a given vertex.
+
 
