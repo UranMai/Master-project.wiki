@@ -3,10 +3,7 @@ Welcome to the Master-project wiki!
 https://science.sciencemag.org/content/sci/suppl/2019/05/01/364.6439.480.DC1/aav5095_Gaiha_SM.pdf
 
 ### Bonds' energies
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987896/
-
-![Table of bonds' energies](https://drive.google.com/drive/u/0/folders/1LUjCl9XKl2xGSl9mX5ajJ3Bfnt4nsqmR)
-
+Table of bonds and their energies defined here https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987896/
 
 ### RSA
 RSA - relative accessible surface area (relative solvent accessibility) of amino acid residue.\
@@ -21,7 +18,7 @@ MaxASA - max solvent area for acid, taken from Rose (1985) _!maybe change to Tei
 Bfactor - temp factor, reflects to atomic fluctuations
 
 ### Salt Bridges
-_J. E. Donald, D. W. Kulp, W. F. DeGrado, Salt bridges: Geometrically specific, designable interactions._
+[_J. E. Donald, D. W. Kulp, W. F. DeGrado, Salt bridges: Geometrically specific, designable interactions._](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3069487/)
 
 Anionic acids: ASP, GLU\
 Cationic acids: LYS, ARG, HIS (TYR, SER)
