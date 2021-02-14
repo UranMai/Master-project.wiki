@@ -2,6 +2,12 @@ Welcome to the Master-project wiki!
 
 https://science.sciencemag.org/content/sci/suppl/2019/05/01/364.6439.480.DC1/aav5095_Gaiha_SM.pdf
 
+### Bonds' energies
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987896/
+
+![Table of bonds' energies](https://drive.google.com/drive/u/0/folders/1LUjCl9XKl2xGSl9mX5ajJ3Bfnt4nsqmR)
+
+
 ### RSA
 RSA - relative accessible surface area (relative solvent accessibility) of amino acid residue.\
 Measure of residue solvent exposure, in other words the extent of accessibility of acid to solvent (water)
