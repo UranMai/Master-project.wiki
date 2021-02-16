@@ -45,14 +45,16 @@ Hydrogen bonds between polar sidechains and water:\
 * https://sci-hub.se/10.1016/0022-2836(91)90271-7#
 * https://www.jbc.org/content/273/25/15458.full.pdf
 
-Involved acids: HIS, TYR, TRP, PHE\
+Involved aromatic side chain rings of acids: HIS, TYR, TRP, PHE\
 Consider 2 cases of angle b/w normals to ring planes of acids (pipi_angle): 
 1. pipi_angle < 90 and
 2. pipi_angle < 90
 
-**Distance and angle criteria:**
-**1. distance b/w centres of rings <= 4.4 A & pipi_angle < 30**
-**2. distance b/w centres of rings <= 5.5 A & 60 < pipi_angle < 120**
+Constraints: 
+1. distance b/w centres of rings <= 4.4 A & pipi_angle < 30
+2. distance b/w centres of rings <= 5.5 A & 60 < pipi_angle < 120
+
+version2: distance < 6 A
 
 ### Pi-Cation interactions
 * https://en.wikipedia.org/wiki/Cation%E2%80%93pi_interaction
