@@ -4,6 +4,7 @@ https://science.sciencemag.org/content/sci/suppl/2019/05/01/364.6439.480.DC1/aav
 
 ### Bonds' energies
 Table of bonds and their energies defined here https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987896/
+![bond_energies](https://user-images.githubusercontent.com/54233946/108077355-7c166f00-707d-11eb-981b-b477c2610fdf.jpg)
 
 ### RSA
 RSA - relative accessible surface area (relative solvent accessibility) of amino acid residue.\
