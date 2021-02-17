@@ -1,10 +1,11 @@
-Welcome to the Master-project wiki!
-
 https://science.sciencemag.org/content/sci/suppl/2019/05/01/364.6439.480.DC1/aav5095_Gaiha_SM.pdf
+
+[RING. Bonds conditions](http://old.protein.bio.unipd.it/ring/about)
 
 ### Bonds' energies
 Table of bonds and their energies defined here https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4987896/
-![bond_energies](https://user-images.githubusercontent.com/54233946/108077355-7c166f00-707d-11eb-981b-b477c2610fdf.jpg)
+
+<img src="https://user-images.githubusercontent.com/54233946/108077355-7c166f00-707d-11eb-981b-b477c2610fdf.jpg" width="550" height="400">
 
 ### RSA
 RSA - relative accessible surface area (relative solvent accessibility) of amino acid residue.\
@@ -59,21 +60,26 @@ version2: distance < 6 A
 ### Pi-Cation interactions
 * https://en.wikipedia.org/wiki/Cation%E2%80%93pi_interaction
 * https://www.pnas.org/content/96/17/9459
+* https://pubs.rsc.org/en/content/articlelanding/2018/sc/c7sc04905f#fn1
 
 We assume Lys and Arg are always protonated.\
-Cationic sidechain (Lys or Arg) and Aromatic sidechain (Phe, Tyr, or Trp)\
-**Distance cutoff - 6 A** and **angle < 30**
+Cationic sidechain (Lys or Arg (more likely)) and Aromatic sidechain (Phe, Tyr, or Trp)\
+Distance cutoff - 6 A and angle < 30 defined [here](https://sci-hub.se/10.1006/jmbi.1994.1022) and [here](https://www.pnas.org/content/96/17/9459)
+
+### Other variants ([anion-Pi](https://pubs.rsc.org/en/content/articlelanding/2016/sc/c5sc01386k#!divAbstract))
+<img src="https://user-images.githubusercontent.com/54233946/108218950-45585b80-7146-11eb-8e1d-ecf2da264ef6.gif" width="250" height="200">
+
 
 ### Disulfide 
 * https://academic.oup.com/peds/article/17/11/795/1632483
 
-CYS amino acids with S atoms, with distance cutoff < 3A. (in article 2.3 A is used)
+CYS amino acids with S atoms, with distance cutoff < 3A (used in RING web server).\
+(in article 2.3 A is used)
 
 ### Van der Waals interactions
-* https://sci-hub.se/https://doi.org/10.1021/j100785a001#
+VdW radii taken from https://sci-hub.se/https://doi.org/10.1021/j100785a001#
 * https://en.wikipedia.org/wiki/Lennard-Jones_potential
-
-Lenard-Jones potential 
+Distance cutoff [criteria](https://sci-hub.se/https://doi.org/10.1039/B206867B)
 
 ### Metal bonds
 * https://sci-hub.se/https://doi.org/10.1107/S0907444906014594#
