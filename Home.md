@@ -1,4 +1,4 @@
-https://science.sciencemag.org/content/sci/suppl/2019/05/01/364.6439.480.DC1/aav5095_Gaiha_SM.pdf
+
 
 [RING. Bonds conditions](http://old.protein.bio.unipd.it/ring/about)
 
